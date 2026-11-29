@@ -7,8 +7,8 @@ def main():
     day, day_of_week = get_days()
     if day_of_week == 'Saturday' and day <= 7:
         monthly()
-    # if day_of_week == 'Sunday':
-    #     weekly()
+    if day_of_week == 'Sunday':
+        weekly()
     daily()
 
 def get_days():
